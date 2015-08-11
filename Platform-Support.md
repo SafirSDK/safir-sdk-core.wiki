@@ -26,4 +26,4 @@ Adding support for another Unix dialect is probably not very difficult, but curr
 
 Recommendations
 ---------------
-If you're going to start using Safir SDK Core, and your choice of platform is still "open" we would recommend either Windows 7 or Ubuntu Linux 14.04 or later, Debian Linux 8 or later or Centos 7 or later.
+If you're going to start using Safir SDK Core, and your choice of platform is still "open" we would recommend either Windows 7 or later, Ubuntu Linux 14.04 or later, Debian Linux 8 or later, or Centos 7 or later.
