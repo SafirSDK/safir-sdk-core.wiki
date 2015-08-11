@@ -22,7 +22,7 @@ Other Unixes, QNX, etc?
 -----------------------
 Currently we only support Linux and Windows.
 
-Adding support for another Unix dialect is probably not very difficult, but currently there are no plans to do so.
+Adding support for another Unix dialect is probably not very difficult, but currently there are no plans to do so. Please get in touch with us if you want to know more.
 
 Recommendations
 ---------------
