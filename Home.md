@@ -1,1 +1,1 @@
-Welcome to the Safir SDK Core wiki!
+![Safir SDK Core logo](https://connect.consoden.se/safir/userContent/logotype128.png)
