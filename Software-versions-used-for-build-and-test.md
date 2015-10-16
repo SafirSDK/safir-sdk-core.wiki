@@ -1,4 +1,5 @@
 Lists of software version installed on our build and test machines for every release.
+The information here is derived from https://connect.consoden.se/safir/job/Show%20Versions%20Summary/.
 
 # 6.1
 ## Linux
