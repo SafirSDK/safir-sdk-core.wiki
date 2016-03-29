@@ -2,7 +2,7 @@ Lists of software version installed on our build and test machines for every rel
 The information here is derived from https://connect.consoden.se/safir/job/Show%20Versions%20Summary/.
 
 # 6.1.1
-For the 6.1.1 builds we have used the same software versions as for the 6.1 builds below, with a few exceptions:
+For the 6.1.1 builds we have used the same software versions as for the 6.1 builds below, with two exceptions:
 
 * Ubuntu build machines have been upgraded to 14.04.4 LTS, which has caused Java to be updated to version 1.7.0_95.
 * Windows VS2013 32 bit build has java 1.8.0_60.
