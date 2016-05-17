@@ -10,7 +10,7 @@ If you have an existing repository in which you need to download the submodules 
 git submodule update --init
 ````
 
-# Updating
+# Syncing mirrors with upstream
 We now have our own mirrors of the third party modules on GitHub. To update one of the mirrors you clone the mirror and then do:
 ````
 git remote add upstream <upstream-repo>
