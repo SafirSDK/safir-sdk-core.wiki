@@ -16,7 +16,7 @@ Old branches do not have git submodules and newer ones may add more. Switching t
 ````
 git submodule deinit
 ````
-And then do an `update --init' after the switch.
+And then do an `update --init` after the switch.
 
 # Syncing mirrors with upstream
 We now have our own mirrors of the third party modules on GitHub. To update one of the mirrors you clone the mirror and then do:
