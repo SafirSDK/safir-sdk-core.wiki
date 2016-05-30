@@ -17,4 +17,8 @@ When you run the installer you will be presented with the choice of installing d
 
 Once you have run the installer you should have some new items in your Start Menu.
 
+To launch a mini-system you can start safir_control and dope_main (by using Win-R or Start-->Run), and then starting Sate from the Start menu (assuming you installed the tools component). If everything works ok you should have a Sate that is connected to the Dob.
+
+Now go and read the User's Guide ;-)
+
 ## Linux
