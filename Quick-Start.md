@@ -22,3 +22,21 @@ To launch a mini-system you can start safir_control and dope_main (by using Win-
 Now go and read the User's Guide ;-)
 
 ## Linux
+
+On Linux we currently provide prebuilt binaries for Ubuntu 14.04 and 16.04 that can be downloaded from https://github.com/SafirSDK/safir-sdk-core/releases. If you're an Arch user there should be an up to date package in the AUR. If you're using another distro you might have to build from source yourself (look at the BUILD.Linux.txt file in the source code).
+
+Once you've downloaded and unpacked the tarball you should have five .deb-files:
+
+* safir-sdk-core: The runtime component which consists of those parts of Safir SDK Core that are needed for running a system built upon Safir SDK Core, and nothing else.
+* safir-sdk-core-tools: The tools component which contains a few tools for debugging Safir SDK Core systems, such as Sate and Dobexplorer.
+* safir-sdk-core-dev: The development component which contains development headers, libraries and tools for building your own applications on top of Safir SDK Core.
+* safir-sdk-core-dbg: Debug symbols for Safir SDK Core
+* safir-sdk-core-testsuite: The test suite component is a bunch of component and system tests for Safir SDK Core itself. It is very unlikely that you want to install this.
+
+These packages can be installed from the command line with "dpkg --install ...", or from a graphical package manager of your choice.
+
+Once you've installed the packages that you want you will need to perform one additional action before you can run Safir applications. Users that are going to run Safir applications need to be added to the "safirusers" group, which can be done with for example "usermod -aG safirusers xxxx". This is needed because otherwise the user does not have write access to some lock file directories etc.
+
+Now you should be able to launch "safir_control", "dope_main" and "sate" to see a minimal system in action. If everything works ok you should have a Sate that is connected to the Dob.
+
+Now go and read the User's Guide ;-)
