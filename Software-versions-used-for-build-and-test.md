@@ -1,5 +1,11 @@
 Lists of software version installed on our build and test machines for every release.
 The information here is derived from https://connect.consoden.se/safir/job/Show%20Versions%20Summary/.
+# 6.3
+Identical to 6.2 (below), with a couple of exceptions:
+
+ * Ubuntu 14.04.4 LTS Java: 1.7.0_101
+ * Ubuntu 16.04 LTS Java: 1.8.0_91
+
 # 6.2
 ## Linux
 For our Linux builds and tests we have used Ubuntu 14.04.4 LTS and Ubuntu 16.04 LTS. The software versions used are the ones delivered with those versions of the distribution:
