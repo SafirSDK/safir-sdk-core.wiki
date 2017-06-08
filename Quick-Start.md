@@ -1,4 +1,4 @@
-# Quick Start
+# Installation
 Here are some instructions for getting started with Safir SDK Core. For more detailed information you should read the Safir SDK Core User's Guide, which can be found at www.safirsdkcore.com/docs.
 
 These instructions will help you install the Safir SDK Core binaries on your computer.
@@ -38,5 +38,11 @@ These packages can be installed from the command line with "dpkg --install ...",
 Once you've installed the packages that you want you will need to perform one additional action before you can run Safir applications. Users that are going to run Safir applications need to be added to the "safirusers" group, which can be done with for example "usermod -aG safirusers xxxx". This is needed because otherwise the user does not have write access to some lock file directories etc.
 
 Now you should be able to launch "safir_control", "dope_main" and "sate" to see a minimal system in action. If everything works ok you should have a Sate that is connected to the Dob.
+
+# Compiling and running the example applications
+
+TBD: This is being written, right now.
+
+# What next?
 
 Now go and read the User's Guide ;-)
