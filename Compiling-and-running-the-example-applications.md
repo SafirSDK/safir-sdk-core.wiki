@@ -5,7 +5,7 @@ applications and will instead have to install them manually by copying
 stuff. Alternatively you can use the 6.3.9 example code by downloading the 6.3.9 sources
 and copying the example directory from there instead of from the installed directory.
 
-If you didn't do that already, install Safir SDK Core as per above.
+If you didn't do that already, install Safir SDK Core as per [Quick Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
 
 ## Windows
 
