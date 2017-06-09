@@ -1,5 +1,3 @@
-# Compiling and running the example applications
-
 THE INSTRUCTIONS BELOW ARE WORK IN PROGRESS! THEY WILL PROBABLY NOT WORK FOR YOU!
 
 
