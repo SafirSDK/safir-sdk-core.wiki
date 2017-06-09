@@ -1,21 +1,32 @@
-THE INSTRUCTIONS BELOW ARE WORK IN PROGRESS! THEY WILL PROBABLY NOT WORK FOR YOU!
-
-
 These instructions will help you to compile the example applications and run them. You
 will need Safir SDK Core version 6.3.9 to be able to follow these instructions. If you
 are using an older version you will not be able to run the install step on the example
-applications and will instead have to install them manually by copying stuff.
+applications and will instead have to install them manually by copying
+stuff. Alternatively you can use the 6.3.9 example code by downloading the 6.3.9 sources
+and copying the example directory from there instead of from the installed directory.
 
 If you didn't do that already, install Safir SDK Core as per above.
 
 ## Windows
 
-You will also need development tools for your platform:
-* For Windows you need Visual Studio (version corresponding to the Safir SDK Core installer you used).
-Copy the example application code to your work area. The code is located in
-`/usr/share/doc/safir-sdk-core/examples` on Linux and in `C:\Program Files\Safir SDK
-Core\docs\examples` on Windows.
+**Windows instructions are incomplete**
 
+You will need to install Visual Studio of a version corresponding to the Safir SDK Core
+installer you used. Express/Community editions work fine. You also need to install
+[CMake](https://cmake.org/download/).
+
+Copy the example application code to your work area. The code is located in `C:\Program
+Files\Safir SDK Core\docs\examples`.
+
+Now you need to build the examples code. This is done in two steps, first configuring the
+code with cmake, and then compiling it. This can be done in several ways, but the
+approach taken here will use the Visual Studio IDE. It is quite possible to use NMake,
+MSBuild or Ninja to build from the command line.
+
+First, open the CMake gui and click "Browse Source...". Select the copied example
+code. Select the same directory for "Browse Build...".
+
+TODO
 
 ## Linux
 
