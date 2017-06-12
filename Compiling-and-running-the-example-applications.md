@@ -5,7 +5,8 @@ applications and will instead have to install them manually by copying
 stuff. Alternatively you can use the 6.3.9 example code by downloading the 6.3.9 sources
 and copying the example directory from there instead of from the installed directory.
 
-If you didn't do that already, install Safir SDK Core as per [Quick Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
+If you didn't do that already, install Safir SDK Core as per [Quick
+Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
 
 ## Windows
 
@@ -18,15 +19,36 @@ installer you used. Express/Community editions work fine. You also need to insta
 Copy the example application code to your work area. The code is located in `C:\Program
 Files\Safir SDK Core\docs\examples`.
 
-Now you need to build the examples code. This is done in two steps, first configuring the
-code with cmake, and then compiling it. This can be done in several ways, but the
-approach taken here will use the Visual Studio IDE. It is quite possible to use NMake,
-MSBuild or Ninja to build from the command line.
+Now you need to build the example dou files and the example application code. This can be
+done in several ways, using the Visual Studio Command line, the Visual Studio IDE or a
+Safir SDK Core tool called *Dobmake*. These instructions are going to use the latter,
+because it is by far the easiest to describe. At some stage we will write up a guide for
+the IDE approach (send us a message to make this happen sooner rather than later).
 
-First, open the CMake gui and click "Browse Source...". Select the copied example
-code. Select the same directory for "Browse Build...".
+Launch Dobmake from the Start Menu and:
 
-TODO
+ 1. Select the CMakeLists.txt file in the copied examples directory for "Dou directory".
+ 2. Set "Prefix" to be the directory to which you want to install the example dou files
+    and binaries. This will be important later.
+ 3. Click "Build & Install".
+ 4. Wait until the build is complete (you can view the log by clicking "Show Log").
+
+You will now have built and installed the dou files and binaries to the directory you
+selected above.
+
+Now you need to edit `typesystem.ini` ("Edit typesystem.ini" in the Start Menu) to let
+Safir SDK Core know where your dou files and the generated dlls are.
+
+Add the following section at the very bottom:
+
+[Example]
+kind=library
+dependencies=Core
+dou_directory=<your install dir>\dou
+cpp_library_location=<your install dir>\bin
+dotnet_assembly_location=<your install dir>\dotnet
+java_jar_location=<your install dir>\java
+
 
 ## Linux
 
@@ -41,7 +63,7 @@ Now copy the example application code to your work area. `cp -r
 Step into the examples directory and run the following commands, one at a time, making
 sure they are successful.
 
-    cmake .              # configure the example code
+    cmake .              # configure the example code (note the space and period!)
     make                 # compile the example code
     sudo make install    # install the binaries and dou files into /usr/local
     sudo /sbin/ldconfig  # make sure Linux can find the new libraries
