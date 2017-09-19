@@ -14,7 +14,9 @@ Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
 
 You will need to install Visual Studio of a version corresponding to the Safir SDK Core
 installer you used. Express/Community editions work fine (beware of licensing
-restrictions, though). You also need to install [CMake](https://cmake.org/download/).
+restrictions, though). You also need to install [CMake](https://cmake.org/download/). 
+If you want to build the example Qt5 gui you will also need to install an appropriate 
+version of Qt5.
 
 Copy the example application code to your work area. The code is located in `C:\Program
 Files\Safir SDK Core\docs\examples`.
@@ -52,8 +54,8 @@ directory you selected in step 2 above):
 
 Now you should be able to launch `safir_control`, `dope_main`, `sate` (use "Run" or a
 command prompt to start the first two, and the start menu for the last one) and see the
-new example types in sate. You can now launch `VehicleAppCpp` and `VehicleAppMmiCppQt` to
-run the C++ example applications.
+new example types in sate. You can now launch `VehicleAppCpp` and `VehicleAppMmiCs` (or
+`VehicleAppMmiCppQt` if you installed Qt5) to run the C++ example applications.
 
 If you have any trouble, check the output of the commands above, and the Windows Event Log.
 
