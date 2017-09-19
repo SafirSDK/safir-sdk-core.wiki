@@ -1,20 +1,20 @@
 These instructions will help you to compile the example applications and run them. You
-will need Safir SDK Core version 6.3.9 to be able to follow these instructions. If you
-are using an older version you will not be able to run the install step on the example
-applications and will instead have to install them manually by copying
-stuff. Alternatively you can use the 6.3.9 example code by downloading the 6.3.9 sources
-and copying the example directory from there instead of from the installed directory.
+will need Safir SDK Core version 6.3.10 to be able to follow these instructions. If you
+want to use an older version of Safir SDK Core the steps will be slightly different, and
+so is outside the scope of this guide.
+
+These instructions show you an easiest way to accomplish this task on each platform.
+There are other ways to accomplish the same thing. For example you could use cmake and
+NMake or Ninja, or QtCreator.
+
+## Windows
 
 If you didn't do that already, install Safir SDK Core as per [Quick
 Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
 
-## Windows
-
-**Windows instructions are incomplete**
-
 You will need to install Visual Studio of a version corresponding to the Safir SDK Core
-installer you used. Express/Community editions work fine. You also need to install
-[CMake](https://cmake.org/download/).
+installer you used. Express/Community editions work fine (beware of licensing
+restrictions, though). You also need to install [CMake](https://cmake.org/download/).
 
 Copy the example application code to your work area. The code is located in `C:\Program
 Files\Safir SDK Core\docs\examples`.
@@ -27,7 +27,7 @@ the IDE approach (send us a message to make this happen sooner rather than later
 
 Launch Dobmake from the Start Menu and:
 
- 1. Select the CMakeLists.txt file in the copied examples directory for "Dou directory".
+ 1. Select the CMakeLists.txt file in the copied *examples* directory for "Dou directory".
  2. Set "Prefix" to be the directory to which you want to install the example dou files
     and binaries. This will be important later.
  3. Click "Build & Install".
@@ -36,23 +36,33 @@ Launch Dobmake from the Start Menu and:
 You will now have built and installed the dou files and binaries to the directory you
 selected above.
 
-Now you need to edit `typesystem.ini` ("Edit typesystem.ini" in the Start Menu) to let
-Safir SDK Core know where your dou files and the generated dlls are.
+Now you need to edit `typesystem.ini` (use "Edit typesystem.ini" in the Start Menu) to
+let Safir SDK Core know where your dou files and the generated dlls are.
 
-Add the following section at the very bottom:
+Add the following section at the very bottom (replacing <your install dir> with the
+directory you selected in step 2 above):
 
-[Example]
-kind=library
-dependencies=Core
-dou_directory=<your install dir>\dou
-cpp_library_location=<your install dir>\bin
-dotnet_assembly_location=<your install dir>\dotnet
-java_jar_location=<your install dir>\java
+    [Example]
+    kind=library
+    dependencies=Core
+    dou_directory=<your install dir>\dou
+    cpp_library_location=<your install dir>\bin
+    dotnet_assembly_location=<your install dir>\dotnet
+    java_jar_location=<your install dir>\java
 
+Now you should be able to launch `safir_control`, `dope_main`, `sate` (use "Run" or a
+command prompt to start the first two, and the start menu for the last one) and see the
+new example types in sate. You can now launch `VehicleAppCpp` and `VehicleAppMmiCppQt` to
+run the C++ example applications.
 
-## Linux
+If you have any trouble, check the output of the commands above, and the Windows Event Log.
 
-First you will need to install the development tools. You need _g++_, _make_ and _cmake_,
+## Ubuntu Linux
+
+If you didn't do that already, install Safir SDK Core as per [Quick
+Start](https://github.com/SafirSDK/safir-sdk-core/wiki/Quick-Start).
+
+Now you will need to install the development tools. You need _g++_, _make_ and _cmake_,
 which can be installed using `sudo apt-get install g++ make cmake`. You may also want to
 install _qt5-default_ if you want to build the example Qt5 gui. Install _mono-devel_ and
 _openjdk-7-jdk_ if you want to try out the C# and Java examples.
