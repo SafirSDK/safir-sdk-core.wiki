@@ -16,7 +16,7 @@ Linux
 -----
 Safir SDK Core will work on all Linux distributions (for x86 and x86_64 hardware) with supported versions of the required tools and libraries. In effect this means that all _reasonably_ new distributions are supported.
 
-We currently build and run our automated tests on Ubuntu 14.04 and Ubuntu 16.04 in both 32 and 64 bit versions. We also have an experimental build on Raspberry Pi Debian Jessie.
+We currently build and run our automated tests on Ubuntu 14.04 and Ubuntu 16.04 in both 32 and 64 bit versions. We also have an ARM build that will work on Raspberry Pi Debian Jessie and BeagleBoard Black (running Debian Jessie).
 
 We provide binary packages for the platforms listed above.
 
