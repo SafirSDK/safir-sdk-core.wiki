@@ -23,7 +23,7 @@ Now go and read the User's Guide ;-)
 
 ## Linux
 
-On Linux we currently provide prebuilt binaries for Ubuntu 14.04 and 16.04 that can be downloaded from https://github.com/SafirSDK/safir-sdk-core/releases. If you're an Arch user there should be an up to date package in the AUR. If you're using another distro you might have to build from source yourself (look at the BUILD.Linux.txt file in the source code).
+On Linux we currently provide prebuilt binaries for Ubuntu 20.04 and Debian Bullseye that can be downloaded from https://github.com/SafirSDK/safir-sdk-core/releases. If you're using another distro you might have to build from source yourself (look at the BUILD.Linux.txt file in the source code).
 
 Once you've downloaded and unpacked the tarball you should have five .deb-files:
 
@@ -35,7 +35,8 @@ Once you've downloaded and unpacked the tarball you should have five .deb-files:
 
 These packages can be installed from the command line with "dpkg --install ...", or from a graphical package manager of your choice.
 
-Once you've installed the packages that you want you will need to perform one additional action before you can run Safir applications. Users that are going to run Safir applications need to be added to the "safirusers" group, which can be done with for example "usermod -aG safirusers xxxx". This is needed because otherwise the user does not have write access to some lock file directories etc.
+Once you've installed the packages that you want you will need to perform one additional action before you can run Safir applications. Users that are going to run Safir applications need to be added to the "safirusers" group, which can be done with for example "usermod -aG safirusers xxxx". This is needed because otherwise the user does not have write access to some lock file directories etc. Don't forget to log out and back in again 
+after changing group memberships.
 
 Now you should be able to launch `safir_control`, `dope_main` and `sate` to see a minimal system in action. If everything works ok you should have a Sate that is connected to the Dob.
 
