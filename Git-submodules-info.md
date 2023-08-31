@@ -1,3 +1,5 @@
+# Deprecated information! Since 7.0 we use conan instead of submodules
+
 # Cloning
 The Safir SDK Core git repository uses git submodules for its third party dependencies. To clone the repository along with all submodules you now have to do:
 ````
