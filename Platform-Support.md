@@ -16,7 +16,7 @@ Linux
 -----
 Safir SDK Core will work on all Linux distributions (for x86 and x86_64 hardware) with supported versions of the required tools and libraries. In effect this means that all _reasonably_ new distributions are supported.
 
-We currently build and run our automated tests on Ubuntu 20.04 and Ubuntu 22.04 in 64 bit and Debian 10 in 32 and 64 bit versions. Previously we have also provided some arm builds, but these build machines are no longer maintained, so we do not know the status of arm support. It will likely "just work", however.
+We currently build and run our automated tests on Ubuntu 20.04 and Ubuntu 22.04 in 64 bit and Debian 11 in 32 and 64 bit versions. Previously we have also provided some arm builds, but these build machines are no longer maintained, so we do not know the status of arm support. It will likely "just work", however.
 
 We provide binary packages for the platforms listed above.
 
@@ -28,4 +28,4 @@ Adding support for another Unix dialect is probably not very difficult, but curr
 
 Recommendations
 ---------------
-If you're going to start using Safir SDK Core, and your choice of platform is still "open" we would recommend either Windows 10 or later, Ubuntu Linux 22.04 or later, Debian Linux 10 or later. If packaging is wanted for some other Linux distribution, please get in touch with us.
+If you're going to start using Safir SDK Core, and your choice of platform is still "open" we would recommend either Windows 10 or later, Ubuntu Linux 22.04 or later, Debian Linux 11 or later. If packaging is wanted for some other Linux distribution, please get in touch with us.
