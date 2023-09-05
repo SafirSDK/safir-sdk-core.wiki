@@ -1,5 +1,70 @@
 Lists of software version installed on our build and test machines for every release.
 The information here is derived from https://connect.consoden.se/safir/job/Show%20Versions%20Summary/.
+
+# 7.2
+
+Some 3rd party dependencies are handled through [Conan](https://conan.io/), and are thus
+the same for all builds of the same version of Safir SDK Core:
+
+* Conan: 1.60.2
+* Protobuf: 3.21.12
+* RapidJSON: cci.20220822
+* WebSocket++: 0.8.2
+
+## Linux
+
+For our Linux builds and tests we have used Ubuntu 20.04.6 LTS, Ubuntu 22.04.3 LTS and
+Debian 11.7. The software versions used are the ones delivered with those versions of the
+distribution:
+
+### Ubuntu 20.04.6 LTS (Focal Fossa)
+* GCC: 9
+* Java: 11.0.20.1
+* Qt: 5.12.8
+* Python: 3.8.10
+* Mono: 6.8.0.105
+* CMake: 3.16.3
+* Boost: 1.71.0
+
+### Ubuntu 22.04.3 LTS (Jammy Jellyfish)
+* GCC: 11
+* Java: 11.0.20.1
+* Qt: 5.15.3
+* Python: 3.10.12
+* Mono: 6.8.0.105
+* CMake: 3.22.1
+* Boost: 1.74.0
+
+### Debian 11.7 (Bullseye)
+* GCC: 10
+* Java: 11.0.20
+* Qt: 5.15.2
+* Python: 3.9.2
+* Mono: 6.8.0.105
+* CMake: 3.18.4
+* Boost: 1.74.0
+
+
+## Windows
+
+For our Windows builds and tests we have used Windows 10 Professional. For Visual Studio
+2015 builds we used "Visual Studio 2015 Professional", and for 2017, 2019 and 2022 we
+used "Build Tools for Visual Studio 2022". The exact compiler versions are listed below.
+
+* Visual Studio 2015 Professional MSVC: 19.0.24215.1
+* Build Tools for Visual Studio 2022: 19.37.32822.0
+* Qt: 5.15.10
+* Boost: 1.83.0
+* Python: 3.11.3
+* CMake: 3.26.3
+* Java: 11.0.18
+* Ninja: 1.11.1
+* NSIS: v3.08
+
+
+# 6.4 - 7.1
+This information was unfortunately not updated for these releases. Please get in touch if you need us to dig up some of this information.
+
 # 6.3
 Identical to 6.2 (below), with a couple of exceptions:
 
