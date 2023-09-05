@@ -52,7 +52,7 @@ For our Windows builds and tests we have used Windows 10 Professional. For Visua
 used "Build Tools for Visual Studio 2022". The exact compiler versions are listed below.
 
 * Visual Studio 2015 Professional MSVC: 19.0.24215.1
-* Build Tools for Visual Studio 2022: 19.37.32822.0
+* Build Tools for Visual Studio 2022 MSVC: 19.37.32822.0
 * Qt: 5.15.10
 * Boost: 1.83.0
 * Python: 3.11.3
