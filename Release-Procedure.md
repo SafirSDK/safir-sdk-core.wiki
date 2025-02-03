@@ -3,6 +3,7 @@ Checklist for making new Safir SDK Core releases.
 1. Update CHANGES.txt
 1. Update VERSION.txt
 1. Update build/packaging/debian/changelog
+1. Update README.txt with distro versions, if needed.
 1. Create git tag and push it
 1. Go to github and add information about the release (under releases), using information from CHANGES.txt.
 1. Run tag build in Jenkins (see All view)
